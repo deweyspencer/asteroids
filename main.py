@@ -20,6 +20,7 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        muh_player.update(dt)
         muh_player.draw(screen)
         pygame.display.flip()
         dt = muh_clock.tick(60)/1000
